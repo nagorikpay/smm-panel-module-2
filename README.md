@@ -1,6 +1,10 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nagorikpay/nagorikpay/main/assets/logo.png" alt="NagorikPay" width="340" />
+</p>
+
 # NagorikPay SMM Panel Module
 
-Accept payments in your SMM panel through [NagorikPay](https://nagorikpay.com) (bKash, Nagad, Rocket, Upay, card and bank).
+Accept payments in your SMM panel through [NagorikPay](https://nagorikpay.com) (bKash, Nagad, Rocket, Upay and bank).
 
 ## Files
 
